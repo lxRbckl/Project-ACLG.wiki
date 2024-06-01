@@ -6,10 +6,12 @@ services:
   aclg:
     image: lxrbckl/project-aclg:latest
     environment:
-      - port=
+      - port=8060
     ports:
-      - "<hostPort>:<containerPort>"
+      - "8060:8060"
 
+x-global:
+  pull: always
 ```
 *`REQUIRED`*
 
