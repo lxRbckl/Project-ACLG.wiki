@@ -3,23 +3,16 @@
 version: '3.8'
 
 services:
-  pascam:
-    image: lxrbckl/project-pascam:latest
+  aclg:
+    image: lxrbckl/project-aclg:latest
     environment:
-      - discordToken=
+      - port=
+    ports:
+      - "<hostPort>:<containerPort>"
 
-      - guildId=
-      - channelId=
-      - applicationId=
-
-      - maxMembers=15
-      - dataFilePath=/data/
-
-    volumes:
-      - /path/on/host:/app/data
 ```
 *`REQUIRED`*
 
 ---
 
-### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-pascam/general)
+### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-aclg/general)
