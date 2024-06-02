@@ -6,8 +6,8 @@ services:
   aclg:
     image: lxrbckl/project-aclg:latest
     environment:
-      - port=8060
-      - host=0.0.0.0
+      - port=
+      - host=
     ports:
       - "8060:8060"
 
