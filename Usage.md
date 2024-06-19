@@ -1,5 +1,7 @@
-### `Docker Compose`
-```yaml
+## Docker Compose
+
+*`docker-compose.yml`*
+```yml
 version: '3.8'
 
 services:
@@ -14,8 +16,9 @@ services:
 x-global:
   pull: always
 ```
-*`REQUIRED`*
+> `command`
 
 ---
 
-### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-aclg/general)
+## Resources
+[`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-aclg/general)
