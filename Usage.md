@@ -16,7 +16,15 @@ services:
 x-global:
   pull: always
 ```
-> `command`
+
+---
+
+## Docker Swarm
+```bash
+
+sudo docker stack deploy -c aclg.yaml aclg
+
+```
 
 ---
 
