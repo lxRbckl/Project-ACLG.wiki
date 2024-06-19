@@ -2,7 +2,7 @@
 
 *`docker-compose.yml`*
 
-`variable` **`required?`** `variable purpose`
+> `variable` **`required?`** `variable purpose`
 ```yml
 version: '3.8'
 
