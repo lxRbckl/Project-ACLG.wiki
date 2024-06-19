@@ -20,6 +20,8 @@ x-global:
 ---
 
 ## Docker Swarm
+
+*`swarm-init.sh`*
 ```bash
 
 sudo docker stack deploy -c aclg.yaml aclg
