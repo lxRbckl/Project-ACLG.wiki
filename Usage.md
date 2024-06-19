@@ -24,7 +24,7 @@ x-global:
 *`swarm-init.sh`*
 ```bash
 
-sudo docker stack deploy -c aclg.yaml aclg
+sudo docker stack deploy -c swarm-init.sh aclg
 
 ```
 
