@@ -1,7 +1,5 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project ACLG
+> Automated Cover Letter Generator.
 
 ---
 ### Why it's discontinued?
