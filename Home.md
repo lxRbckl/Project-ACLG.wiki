@@ -2,6 +2,7 @@
 > Automated Cover Letter Generator.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
