@@ -14,9 +14,6 @@ services:
       - host=
     ports:
       - "8060:8060"
-
-x-global:
-  pull: always
 ```
 
 ---
