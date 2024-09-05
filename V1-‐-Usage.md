@@ -19,17 +19,6 @@ services:
 
 ---
 
-## Docker Swarm
-
-*`init-aclg.sh`*
-```sh
-
-sudo docker stack deploy -c init-aclg.sh aclg
-
-```
-
----
-
 ## Resources
 [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-aclg/general)
 
