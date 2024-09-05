@@ -15,7 +15,7 @@ services:
     ports:
       - "8060:8060"
 ```
-`note: change ports to value set in environmental variable.`
+`note: change *ports* to value set in environmental variable.`
 
 ---
 
